@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+:root {
+  --background: 180 20% 99%;
+  --foreground: 200 25% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 200 25% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 200 25% 10%;
+  --primary: 174 62% 38%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 180 15% 95%;
+  --secondary-foreground: 200 25% 10%;
+  --muted: 180 10% 96%;
+  --muted-foreground: 200 10% 40%;
+  --accent: 35 90% 55%;
+  --accent-foreground: 200 25% 10%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 180 10% 90%;
+  --input: 180 10% 90%;
+  --ring: 174 62% 38%;
+  --radius: 0.625rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: hsl(var(--foreground));
+  background-color: hsl(var(--background));
+}
+
+.font-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Custom Tailwind Overrides/Additions */
+.text-balance {
+  text-wrap: balance;
+}
+
+.backdrop-blur-md {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Lucide icon resizing */
+[data-lucide] {
+  width: 1em;
+  height: 1em;
+}
+
+/* Specific component fixes for static version */
+.hidden-mobile {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .hidden-mobile {
+    display: flex;
+  }
+}

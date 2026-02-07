@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adham Fahim </title>
+    <meta name="description"
+        content="Professional dental care with a personal touch. Cosmetic dentistry, implants, orthodontics and more.">
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: 'hsl(var(--background))',
+                        foreground: 'hsl(var(--foreground))',
+                        card: {
+                            DEFAULT: 'hsl(var(--card))',
+                            foreground: 'hsl(var(--card-foreground))',
+                        },
+                        popover: {
+                            DEFAULT: 'hsl(var(--popover))',
+                            foreground: 'hsl(var(--popover-foreground))',
+                        },
+                        primary: {
+                            DEFAULT: 'hsl(var(--primary))',
+                            foreground: 'hsl(var(--primary-foreground))',
+                        },
+                        secondary: {
+                            DEFAULT: 'hsl(var(--secondary))',
+                            foreground: 'hsl(var(--secondary-foreground))',
+                        },
+                        muted: {
+                            DEFAULT: 'hsl(var(--muted))',
+                            foreground: 'hsl(var(--muted-foreground))',
+                        },
+                        accent: {
+                            DEFAULT: 'hsl(var(--accent))',
+                            foreground: 'hsl(var(--accent-foreground))',
+                        },
+                        border: 'hsl(var(--border))',
+                        input: 'hsl(var(--input))',
+                        ring: 'hsl(var(--ring))',
+                    },
+                    borderRadius: {
+                        lg: 'var(--radius)',
+                        md: 'calc(var(--radius) - 2px)',
+                        sm: 'calc(var(--radius) - 4px)',
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="antialiased">
+    <!-- Navbar -->
+    <header id="navbar"
+        class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+            <a href="#home" class="flex items-center gap-2">
+                <div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary">
+                    <span class="text-lg font-bold text-primary-foreground">D</span>
+                </div>
+                <div>
+                    <span class="font-serif text-xl font-bold tracking-tight text-foreground">Adham Fahim</span>
+                    <span class="block text-xs tracking-widest uppercase text-muted-foreground">Dental Care</span>
+                </div>
+            </a>
+
+            <!-- Desktop nav -->
+            <ul class="hidden lg:flex items-center gap-8">
+                <li><a href="#home"
+                        class="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">Home</a>
+                </li>
+                <li><a href="#about"
+                        class="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">About</a>
+                </li>
+                <li><a href="#services"
+                        class="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">Services</a>
+                </li>
+                <li><a href="#cases"
+                        class="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">Gallery</a>
+                </li>
+                <li><a href="#reviews"
+                        class="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">Reviews</a>
+                </li>
+                <li><a href="#contact"
+                        class="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">Contact</a>
+                </li>
+            </ul>
+
+            <div class="hidden lg:flex items-center gap-3">
+                <a href="tel:+11234567890" class="flex items-center gap-2 text-sm font-medium text-foreground">
+                    <i data-lucide="phone" class="h-4 w-4 text-primary"></i>
+                    01507003056
+                </a>
+                
+            </div>
+
+            <!-- Mobile toggle -->
+            <button id="mobile-menu-toggle" class="lg:hidden text-foreground" aria-label="Toggle menu">
+                <i data-lucide="menu" class="h-6 w-6"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-border bg-background px-6 pb-6 shadow-lg">
+            <ul class="flex flex-col gap-4 pt-4">
+                <li><a href="#home" class="mobile-nav-link text-base font-medium text-foreground">Home</a></li>
+                <li><a href="#about" class="mobile-nav-link text-base font-medium text-foreground">About</a></li>
+                <li><a href="#services" class="mobile-nav-link text-base font-medium text-foreground">Services</a></li>
+                <li><a href="#gallery" class="mobile-nav-link text-base font-medium text-foreground">Gallery</a></li>
+                <li><a href="#testimonials"
+                        class="mobile-nav-link text-base font-medium text-foreground">Rates</a></li>
+                <li><a href="#contact" class="mobile-nav-link text-base font-medium text-foreground">Contact</a></li>
+            </ul>
+            <div class="mt-6 flex flex-col gap-3">
+                <a href="tel:+11234567890" class="flex items-center gap-2 text-sm font-medium text-foreground">
+                    <i data-lucide="phone" class="h-4 w-4 text-primary"></i>
+                    +201507003056
+                </a>
+                <a href="#contact"
+                    class="mobile-nav-link inline-flex items-center justify-center rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground w-full">
+                    Book Appointment
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-screen flex items-center overflow-hidden pt-20">
+
+  <!-- Background -->
+  <div class="absolute inset-0 z-0">
+
+    <!-- Doctor Image -->
+    <img
+      src="adham2.jpeg?auto=format&fit=crop&q=80&w=1000"
+      alt="Dr. Adham Fahim"
+      class="h-full w-full object-cover opacity-25 blur-[1px]"
+    />
+
+    <!-- Gradient Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-foreground/85 via-foreground/65 to-foreground/30"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 mx-auto w-full max-w-7xl px-6 py-20">
+    <div class="max-w-2xl">
+
+      <div
+        class="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2 backdrop-blur-sm">
+        <div class="flex gap-0.5" id="hero-stars"></div>
+        <span class="text-xs font-medium text-background">
+          Trusted Dental Care
+        </span>
+      </div>
+
+      <h1
+        class="font-serif text-4xl font-bold leading-tight tracking-tight text-background sm:text-5xl md:text-6xl lg:text-7xl text-balance">
+        Your Smile, <span class="text-primary">Our Passion</span>
+      </h1>
+
+      <p class="mt-6 max-w-lg text-lg leading-relaxed text-background/80">
+        Experience world-class dental care in a warm, welcoming environment.
+        From routine checkups to complete smile makeovers, we are here for you.
+      </p>
+
+      <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+        <a href="#contact"
+          class="inline-flex items-center justify-center rounded-lg bg-primary px-8 py-4 text-base font-medium text-primary-foreground transition-colors hover:bg-primary/90">
+         call us
+          <i data-lucide="arrow-right" class="ml-2 h-4 w-4"></i>
+        </a>
+        <a href="#services"
+          class="inline-flex items-center justify-center rounded-lg border border-background/30 bg-transparent px-8 py-4 text-base font-medium text-background transition-colors hover:bg-background/10">
+          Explore Services
+        </a>
+      </div>
+
+      <!-- Stats -->
+      <div class="mt-16 grid grid-cols-3 gap-8 border-t border-background/20 pt-8">
+        <div>
+          <p class="font-serif text-3xl font-bold text-background md:text-4xl">1+</p>
+          <p class="mt-1 text-sm text-background/60">Years Experience</p>
+        </div>
+        <div>
+          <p class="font-serif text-3xl font-bold text-background md:text-4xl">10+</p>
+          <p class="mt-1 text-sm text-background/60">Patients Treated</p>
+        </div>
+        <div>
+          <p class="font-serif text-3xl font-bold text-background md:text-4xl">98%</p>
+          <p class="mt-1 text-sm text-background/60">Satisfaction Rate</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+        <!-- About Section -->
+        <section id="about" class="py-24 lg:py-32">
+            <div class="mx-auto max-w-7xl px-6">
+                <div class="grid items-center gap-16 lg:grid-cols-2">
+                    <div class="relative">
+                        <div class="relative aspect-[4/5] overflow-hidden rounded-2xl">
+                            <img src="adham.jpeg?auto=format&fit=crop&q=80&w=1000"
+                                alt="Dr. Adham - Professional portrait" class="h-full w-full object-cover">
+                        </div>
+                        <div
+                            class="absolute -bottom-6 -right-6 rounded-xl bg-card p-6 shadow-xl border border-border hidden sm:block">
+                            <p class="font-serif text-4xl font-bold text-primary">1+</p>
+                            <p class="text-sm text-muted-foreground">Years of practice</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="text-sm font-semibold uppercase tracking-widest text-primary">About the Doctor</p>
+                        <h2
+                            class="mt-3 font-serif text-3xl font-bold text-foreground sm:text-4xl lg:text-5xl text-balance">
+                            Meet Adham Fahim </h2>
+                        <p class="mt-6 text-lg leading-relaxed text-muted-foreground">
+                            Dr. Adham …
+A final-year dental student with a strong passion for dentistry and a high level of attention to detail. Skilled in handling various dental cases with a focus on quality, precision, and patient comfort. Continuously striving to enhance clinical skills and stay up to date with the latest advancements in the field.
+                        </p>
+                      
+
+                        <div class="mt-10 grid gap-6">
+                            <div class="flex gap-4">
+                                <div
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                                    <i data-lucide="graduation-cap" class="h-6 w-6 text-primary"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-foreground">Expertise & Compassion</h3>
+                                    <p class="text-sm text-muted-foreground">Combining advanced dental knowledge with a
+                                        caring approach to ensure the best outcomes for every patient</p>
+                            </div>
+                           
+                              
+                            </div>
+                            <div class="flex gap-4">
+                                <div
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                                    <i data-lucide="heart" class="h-6 w-6 text-primary"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-foreground">Patient First</h3>
+                                    <p class="text-sm text-muted-foreground">Compassionate care with a focus on comfort
+                                        and results</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="bg-secondary py-24 lg:py-32">
+            <div class="mx-auto max-w-7xl px-6">
+                <div class="mx-auto max-w-2xl text-center">
+                    <p class="text-sm font-semibold uppercase tracking-widest text-primary">What We Offer</p>
+                    <h2 class="mt-3 font-serif text-3xl font-bold text-foreground sm:text-4xl lg:text-5xl text-balance">
+                        Our Services</h2>
+                    <p class="mt-4 text-lg text-muted-foreground">
+                        From routine care to advanced procedures, we provide a full spectrum of dental services under
+                        one roof.
+                    </p>
+                </div>
+
+                <!-- Featured services -->
+                <div class="mt-16 grid gap-8 md:grid-cols-3">
+                    <div
+                        class="group relative overflow-hidden rounded-2xl bg-card border border-border transition-shadow hover:shadow-lg">
+                        <div class="relative aspect-[4/3] overflow-hidden">
+                            <img src="com.jpeg?auto=format&fit=crop&q=80&w=1000"
+                                alt="Cosmetic Dentistry"
+                                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between">
+                                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+                                    <i data-lucide="sparkles" class="h-5 w-5 text-primary"></i>
+                                </div>
+                                <i data-lucide="arrow-up-right"
+                                    class="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg font-semibold text-foreground">Cosmetic Dentistry</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">teeth fillings, teeth whitening, and
+                                restoring broken teeth to give you the confidence to light up any room.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="group relative overflow-hidden rounded-2xl bg-card border border-border transition-shadow hover:shadow-lg">
+                        <div class="relative aspect-[4/3] overflow-hidden">
+                            <img src="fix.jpeg?auto=format&fit=crop&q=80&w=1000"
+                                alt="Dental Implants"
+                                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between">
+                                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+                                    <i data-lucide="shield-check" class="h-5 w-5 text-primary"></i>
+                                </div>
+                                <i data-lucide="arrow-up-right"
+                                    class="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg font-semibold text-foreground">fixed prosthodontics</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">crowns, bridges and veneers
+                           </p>
+                        </div>
+                    </div>
+                    <div
+                        class="group relative overflow-hidden rounded-2xl bg-card border border-border transition-shadow hover:shadow-lg">
+                        <div class="relative aspect-[4/3] overflow-hidden">
+                            <img src="remov.jpeg?auto=format&fit=crop&q=80&w=1000"
+                                alt="Orthodontics"
+                                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between">
+                                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+                                    <i data-lucide="smile" class="h-5 w-5 text-primary"></i>
+                                </div>
+                                <i data-lucide="arrow-up-right"
+                                    class="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg font-semibold text-foreground">removable prosthodontics</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">partial or complete dentures</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other services -->
+                <div class="mt-8 grid gap-6 md:grid-cols-3">
+                    <div
+                        class="group flex gap-4 rounded-xl bg-card border border-border p-6 transition-shadow hover:shadow-md">
+                        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                            <i data-lucide="scan-line" class="h-6 w-6 text-primary"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-foreground">Digital X-Rays</h3>
+                            <p class="mt-1 text-sm leading-relaxed text-muted-foreground">State-of-the-art digital
+                                imaging for faster, more accurate diagnoses with minimal radiation.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="group flex gap-4 rounded-xl bg-card border border-border p-6 transition-shadow hover:shadow-md">
+                        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                            <i data-lucide="stethoscope" class="h-6 w-6 text-primary"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-foreground">General Checkups</h3>
+                            <p class="mt-1 text-sm leading-relaxed text-muted-foreground">Comprehensive exams,
+                                professional cleanings, and preventive care to keep your smile healthy.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="group flex gap-4 rounded-xl bg-card border border-border p-6 transition-shadow hover:shadow-md">
+                        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                            <i data-lucide="baby" class="h-6 w-6 text-primary"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-foreground">Pediatric Dentistry</h3>
+                            <p class="mt-1 text-sm leading-relaxed text-muted-foreground">Gentle, fun dental care for
+                                kids of all ages in a comfortable and friendly environment.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <a href="#contact"
+                        class="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
+                        Have questions? Get in touch
+                        <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+     <section id="cases" class="py-24 bg-muted/30">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="text-sm font-semibold uppercase tracking-widest text-primary">
+        Cases
+      </p>
+      <h2 class="mt-3 font-serif text-3xl font-bold sm:text-4xl">
+        Before & After Cases
+      </h2>
+      <p class="mt-4 text-muted-foreground">
+        Real cases with natural and precise results.
+      </p>
+    </div>
+
+    <div class="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+      <!-- CASE -->
+      <div class="bg-white rounded-2xl p-6 shadow-sm">
+        <h3 class="text-lg font-semibold mb-4">
+        Upper Complete Denture with Lower Partial Denture
+        </h3>
+
+        <div class="grid grid-cols-2 gap-4">
+
+          <!-- BEFORE -->
+          <div
+            class="relative aspect-[3/4] bg-neutral-100 rounded-xl flex items-center justify-center cursor-zoom-in"
+            onclick="openModal(this)"
+          >
+            <img src="الحج قبل .jpeg" class="object-contain max-h-full max-w-full" />
+            <span class="absolute top-3 left-3 text-xs bg-black/70 text-white px-2 py-1 rounded">
+              Before
+            </span>
+          </div>
+
+          <!-- AFTER -->
+          <div
+            class="relative aspect-[3/4] bg-neutral-100 rounded-xl flex items-center justify-center cursor-zoom-in"
+            onclick="openModal(this)"
+          >
+            <img src="الحج بعد .jpeg" class="object-contain max-h-full max-w-full" />
+            <span class="absolute top-3 left-3 text-xs bg-black/70 text-white px-2 py-1 rounded">
+              After
+            </span>
+          </div>
+
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm">
+        <h3 class="text-lg font-semibold mb-4">
+        Scaling and Calculus Removal
+        </h3>
+
+        <div class="grid grid-cols-2 gap-4">
+
+          <!-- BEFORE -->
+          <div
+            class="relative aspect-[3/4] bg-neutral-100 rounded-xl flex items-center justify-center cursor-zoom-in"
+            onclick="openModal(this)"
+          >
+            <img src="WhatsApp Image 2026-01-07 at 7.13.26 PM.jpeg" class="object-contain max-h-full max-w-full" />
+            <span class="absolute top-3 left-3 text-xs bg-black/70 text-white px-2 py-1 rounded">
+              Before
+            </span>
+          </div>
+
+          <!-- AFTER -->
+          <div
+            class="relative aspect-[3/4] bg-neutral-100 rounded-xl flex items-center justify-center cursor-zoom-in"
+            onclick="openModal(this)"
+          >
+            <img src="WhatsApp Image 2026-01-07 at 7.13.31 PM.jpeg" class="object-contain max-h-full max-w-full" />
+            <span class="absolute top-3 left-3 text-xs bg-black/70 text-white px-2 py-1 rounded">
+              After
+            </span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 shadow-sm">
+        <h3 class="text-lg font-semibold mb-4">
+      Caries Removal and Teeth Restoration
+        </h3>
+
+        <div class="grid grid-cols-2 gap-4">
+
+          <!-- BEFORE -->
+          <div
+            class="relative aspect-[3/4] bg-neutral-100 rounded-xl flex items-center justify-center cursor-zoom-in"
+            onclick="openModal(this)"
+          >
+            <img src="opt be.jpeg" class="object-contain max-h-full max-w-full" />
+            <span class="absolute top-3 left-3 text-xs bg-black/70 text-white px-2 py-1 rounded">
+              Before
+            </span>
+          </div>
+
+          <!-- AFTER -->
+          <div
+            class="relative aspect-[3/4] bg-neutral-100 rounded-xl flex items-center justify-center cursor-zoom-in"
+            onclick="openModal(this)"
+          >
+            <img src="opt af.jpeg" class="object-contain max-h-full max-w-full" />
+            <span class="absolute top-3 left-3 text-xs bg-black/70 text-white px-2 py-1 rounded">
+              After
+            </span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 shadow-sm">
+        <h3 class="text-lg font-semibold mb-4">
+       Bridge for Replacing Missing Teeth
+        </h3>
+
+        <div class="grid grid-cols-2 gap-4">
+
+          <!-- BEFORE -->
+          <div
+            class="relative aspect-[3/4] bg-neutral-100 rounded-xl flex items-center justify-center cursor-zoom-in"
+            onclick="openModal(this)"
+          >
+            <img src="fixed be.jpeg" class="object-contain max-h-full max-w-full" />
+            <span class="absolute top-3 left-3 text-xs bg-black/70 text-white px-2 py-1 rounded">
+              Before
+            </span>
+          </div>
+
+          <!-- AFTER -->
+          <div
+            class="relative aspect-[3/4] bg-neutral-100 rounded-xl flex items-center justify-center cursor-zoom-in"
+            onclick="openModal(this)"
+          >
+            <img src="fixed af.jpeg" class="object-contain max-h-full max-w-full" />
+            <span class="absolute top-3 left-3 text-xs bg-black/70 text-white px-2 py-1 rounded">
+              After
+            </span>
+          </div>
+
+        </div>
+      </div>
+      <!-- انسخ الكارت ده لأي Case تانية -->
+
+    </div>
+  </div>
+</section>
+
+
+
+
+        <!-- Testimonials Section -->
+       <section id="reviews" class="bg-secondary py-24 lg:py-32">
+  <div class="mx-auto max-w-7xl px-6">
+    <!-- Header -->
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="text-sm font-semibold uppercase tracking-widest text-primary">Patient Stories</p>
+      <h2 class="mt-3 font-serif text-3xl font-bold text-foreground sm:text-4xl lg:text-5xl">
+        What Our Patients Say
+      </h2>
+      <p class="mt-4 text-lg text-muted-foreground">
+        Real experiences from real patients who trust us with their smiles.
+      </p>
+    </div>
+
+    <!-- Testimonials Grid -->
+    <div class="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      
+      <!-- Testimonial 1 -->
+      <div class="bg-white rounded-2xl p-4 shadow hover:shadow-lg transition">
+        <div class="relative aspect-[3/4] bg-neutral-100 rounded-xl overflow-hidden flex items-center justify-center">
+          <img src="rev1.jpeg" alt="Patient 1" class="object-contain max-h-full max-w-full">
+        </div>
+        <p class="mt-4 text-right text-base text-foreground">
+        </p>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="bg-white rounded-2xl p-4 shadow hover:shadow-lg transition">
+        <div class="relative aspect-[3/4] bg-neutral-100 rounded-xl overflow-hidden flex items-center justify-center">
+          <img src="rev2.jpeg" alt="Patient 2" class="object-contain max-h-full max-w-full">
+        </div>
+        <p class="mt-4 text-right text-base text-foreground">
+        </p>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="bg-white rounded-2xl p-4 shadow hover:shadow-lg transition">
+        <div class="relative aspect-[3/4] bg-neutral-100 rounded-xl overflow-hidden flex items-center justify-center">
+          <img src="rev3.jpeg" alt="Patient 3" class="object-contain max-h-full max-w-full">
+        </div>
+        <p class="mt-4 text-right text-base text-foreground">
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 lg:py-32">
+            <div class="mx-auto max-w-7xl px-6">
+                <div class="grid gap-16 lg:grid-cols-2">
+                    <!-- Left - Info -->
+                    <div>
+                        <p class="text-sm font-semibold uppercase tracking-widest text-primary">Get in Touch</p>
+                        <h2
+                            class="mt-3 font-serif text-3xl font-bold text-foreground sm:text-4xl lg:text-5xl text-balance">
+                            Book Your Appointment</h2>
+                        <p class="mt-4 text-lg text-muted-foreground">
+                            Ready to take the first step towards a healthier, brighter smile? Reach out today and our
+                            team will get back to you promptly.
+                        </p>
+
+                        <div class="mt-10 grid gap-6">
+                            <div class="flex gap-4">
+                                <div
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                                    <i data-lucide="map-pin" class="h-5 w-5 text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                                        Address</p>
+                                    <a href="" target="_blank"
+                                        class="text-foreground hover:text-primary transition-colors">Soon</a>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                                    <i data-lucide="phone" class="h-5 w-5 text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                                        Phone</p>
+                                    <a href="tel:+201507003056"
+                                        class="text-foreground hover:text-primary transition-colors">01507003056</a>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                                    <i data-lucide="mail" class="h-5 w-5 text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                                        Email</p>
+                                    <a href="mailto:adhmm9063@gmail.com"
+                                        class="text-foreground hover:text-primary transition-colors">adhmm9063@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                                    <i data-lucide="clock" class="h-5 w-5 text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                                        Hours</p>
+                                    <p class="text-foreground">ٍSoon</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social -->
+                        <div class="mt-10">
+                            <p class="text-sm font-semibold text-muted-foreground mb-3">Follow Us</p>
+                            <div class="flex gap-3">
+                                <a href="https://www.instagram.com/dr_adhamfahim?igsh=MXJ2cXFlaWVqc3hqeQ=="
+                                    class="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors hover:bg-primary hover:text-primary-foreground hover:border-primary">
+                                    <i data-lucide="instagram" class="h-4 w-4"></i>
+                                </a>
+                                <a href="https://www.facebook.com/share/17qsqfArTV/?mibextid=wwXIfr"
+                                    class="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors hover:bg-primary hover:text-primary-foreground hover:border-primary">
+                                    <i data-lucide="facebook" class="h-4 w-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                   
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-border bg-secondary">
+        <div class="mx-auto max-w-7xl px-6 py-12">
+            <div class="flex flex-col items-center gap-8 md:flex-row md:justify-between">
+                <div class="flex items-center gap-2">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary">
+                        <span class="text-lg font-bold text-primary-foreground">D</span>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl font-bold tracking-tight text-foreground">Dr. Adham</span>
+                        <span class="block text-xs tracking-widest uppercase text-muted-foreground">Dental Care</span>
+                    </div>
+                </div>
+
+                <nav>
+                    <ul class="flex flex-wrap items-center justify-center gap-6">
+                        <li><a href="#home"
+                                class="text-sm text-muted-foreground transition-colors hover:text-foreground">Home</a>
+                        </li>
+                        <li><a href="#about"
+                                class="text-sm text-muted-foreground transition-colors hover:text-foreground">About</a>
+                        </li>
+                        <li><a href="#services"
+                                class="text-sm text-muted-foreground transition-colors hover:text-foreground">Services</a>
+                        </li>
+                        <li><a href="#gallery"
+                                class="text-sm text-muted-foreground transition-colors hover:text-foreground">Gallery</a>
+                        </li>
+                        <li><a href="#reviews"
+                                class="text-sm text-muted-foreground transition-colors hover:text-foreground">Reviews</a>
+                        </li>
+                        <li><a href="#contact"
+                                class="text-sm text-muted-foreground transition-colors hover:text-foreground">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="mt-8 border-t border-border pt-8 text-center">
+                <p class="text-sm text-muted-foreground" id="copyright">
+                    &copy; <span id="year"></span> Dr. Adham Dental. All rights reserved.
+                    Designed by Mostafa A.Nassar
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox"
+        class="fixed inset-0 z-50 hidden flex items-center justify-center bg-foreground/80 backdrop-blur-sm p-6">
+        <button id="lightbox-close" class="absolute top-6 right-6 text-background hover:text-background/80"
+            aria-label="Close preview">
+            <i data-lucide="x" class="h-8 w-8"></i>
+        </button>
+        <div class="relative max-h-[80vh] max-w-[90vw] transition-transform duration-300 scale-95"
+            id="lightbox-container">
+            <img src="" alt="Gallery preview" id="lightbox-img"
+                class="max-h-[80vh] max-w-[90vw] object-contain rounded-lg">
+        </div>
+    </div>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
